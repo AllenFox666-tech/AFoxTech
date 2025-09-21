@@ -1,0 +1,11 @@
+id: AFoxTech
+name: AFoxTech
+depends: []
+pluginDepends: []
+scriptListener: ''
+version: rsc
+description: "有问题联系QQ3769337298"
+authors:
+- "AllenFox666"
+repo: ''
+idpattern: AFOX_%0

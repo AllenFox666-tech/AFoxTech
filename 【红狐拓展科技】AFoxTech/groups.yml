@@ -1,0 +1,78 @@
+AFoxTech:
+  lateInit: false
+  type: nested
+  tier: 0
+  item:
+    material_type: skull_hash
+    material: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ4N2JhYWEwZjViOTFkNjFjNGE2Njg2NjY4NzJiZTRkYWIyODZjOWQ2NDM2MzczYmEyOTFkZGEwZGNlYmZjMCJ9fX0=
+    name: '&4&l红狐拓展科技'
+    lore:
+      - '&7喷不了，这是真轮椅'
+jiqi:
+  lateInit: false
+  type: sub
+  tier: 0
+  item:
+    material_type: skull_hash
+    material: da88ab0af11230d3a4683e033354c428115d52a9588c93f3263512e440214600
+    name: '{#F5280E}&l红{#F5400E}&l狐{#F55B0E}&l拓{#F5690E}&l展 &5- §9&l机器 '
+  parent: AFoxTech
+dongli:
+  lateInit: false
+  type: sub
+  tier: 1
+  item:
+    material: netherite_ingot
+    name: '{#F5280E}&l红{#F5400E}&l狐{#F55B0E}&l拓{#F5690E}&l展 &5- &3&l动力科技 '
+  parent: AFoxTech
+wujin:
+  lateInit: false
+  type: sub
+  tier: 2
+  item:
+    material: nether_star
+    name: '{#F5280E}&l红{#F5400E}&l狐{#F55B0E}&l拓{#F5690E}&l展 &5- &a&l无尽 '
+  parent: AFoxTech
+jiyin:
+  lateInit: false
+  type: sub
+  tier: 2
+  item:
+    material_type: skull_hash
+    material: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2EzNTgyY2U0ODg5MzMzZGFkMzI5ZTRlMjQzNzJhMDNhNWRhYTJjMzQyODBjNTYyNTZhZjUyODNlZGIwNDNmOCJ9fX0=
+    name: '{#F5280E}&l红{#F5400E}&l狐{#F55B0E}&l拓{#F5690E}&l展 &5- &4&l鸡因工程 '
+  parent: AFoxTech
+gongye:
+  lateInit: false
+  type: sub
+  tier: 2
+  item:
+    material_type: skull_hash
+    material: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODYzYmQ5Y2JjYWMzOGIzYWQ0MzVkMTY5ODVmZGE4YzVkMjQ4ZWM5ZWE0NzkxNTE2M2NmYTc4YTM4MTAzNmNhOCJ9fX0=
+    name: '{#F5280E}&l红{#F5400E}&l狐{#F55B0E}&l拓{#F5690E}&l展 &5- &e&l工业 '
+  parent: AFoxTech
+modi:
+  lateInit: false
+  type: sub
+  tier: 2
+  item:
+    material_type: skull_hash
+    material: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWIyNDYzMjIyYjk3NjExOGNjN2JhZWY3NjdiNzc1YzMwMjI2NTRjNDU5OWI1N2E4NmMzZTM0N2Y0OGY5MDI0NCJ9fX0=
+    name: '{#F5280E}&l红{#F5400E}&l狐{#F55B0E}&l拓{#F5690E}&l展 &5- &1&l末地科技 '
+  parent: AFoxTech
+
+
+
+
+
+
+
+zhongji:
+  lateInit: false
+  type: sub
+  tier: 2
+  item:
+    material_type: skull_hash
+    material: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzQ4N2JhYWEwZjViOTFkNjFjNGE2Njg2NjY4NzJiZTRkYWIyODZjOWQ2NDM2MzczYmEyOTFkZGEwZGNlYmZjMCJ9fX0=
+    name: '{#F5280E}&l红{#F5400E}&l狐{#F55B0E}&l拓{#F5690E}&l展 &5- &b&l终极机器 '
+  parent: AFoxTech

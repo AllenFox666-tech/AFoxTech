@@ -1,0 +1,597 @@
+BEE_CORE:
+  lateInit: false
+  item_group: dongli
+  item:
+    name: '&b蜜蜂动力核心'
+    material: honeycomb
+    amount: 1
+  placeable: false
+  recipe_type: ENHANCED_CRAFTING_TABLE
+BEE_CIGANG:
+  lateInit: false
+  item_group: dongli
+  item:
+    name: '&7蜜蜂&4磁钢&7组件'
+    lore:
+      - '&8只用作制造蜜蜂的材料，无法作为机器使用'
+      - ' '
+    material: beehive
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: DYNATECH_ANCIENT_MACHINE_CORE
+      amount: 1
+    2:
+      material_type: slimefun
+      material: DYNATECH_MACHINE_SCRAP
+      amount: 1
+    3:
+      material_type: slimefun
+      material: DYNATECH_ANCIENT_MACHINE_CORE
+      amount: 1
+    4:
+      material_type: slimefun
+      material: DYNATECH_ADVANCED_MACHINE_SCRAP
+      amount: 1
+    5:
+      material_type: slimefun
+      material: MAGSTEEL
+      amount: 1
+    6:
+      material_type: slimefun
+      material: DYNATECH_ADVANCED_MACHINE_SCRAP
+      amount: 1
+    7:
+      material_type: slimefun
+      material: DYNATECH_ANCIENT_MACHINE_CORE
+      amount: 1
+    8:
+      material_type: slimefun
+      material: DYNATECH_MACHINE_SCRAP
+      amount: 1
+    9:
+      material_type: slimefun
+      material: DYNATECH_ANCIENT_MACHINE_CORE
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+BEE_QINGTONGDING:
+  lateInit: false
+  item_group: dongli
+  item:
+    name: '&7蜜蜂&b青铜锭&7组件'
+    lore:
+      - '&8只用作制造蜜蜂的材料，无法作为机器使用'
+      - ' '
+    material: beehive
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: DYNATECH_ANCIENT_MACHINE_CORE
+      amount: 1
+    2:
+      material_type: slimefun
+      material: DYNATECH_MACHINE_SCRAP
+      amount: 1
+    3:
+      material_type: slimefun
+      material: DYNATECH_ANCIENT_MACHINE_CORE
+      amount: 1
+    4:
+      material_type: slimefun
+      material: DYNATECH_ADVANCED_MACHINE_SCRAP
+      amount: 1
+    5:
+      material_type: slimefun
+      material: BRONZE_INGOT
+      amount: 1
+    6:
+      material_type: slimefun
+      material: DYNATECH_ADVANCED_MACHINE_SCRAP
+      amount: 1
+    7:
+      material_type: slimefun
+      material: DYNATECH_ANCIENT_MACHINE_CORE
+      amount: 1
+    8:
+      material_type: slimefun
+      material: DYNATECH_MACHINE_SCRAP
+      amount: 1
+    9:
+      material_type: slimefun
+      material: DYNATECH_ANCIENT_MACHINE_CORE
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_XIAJIEHEJINDING:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l下界合金&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: netherite_ingot
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: netherite_ingot
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_ZUANSHI:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l钻石&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: diamond
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: diamond
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_LVBAOSHI:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l绿宝石&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: emerald
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: emerald
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_LVBAOSHI:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l绿宝石&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: emerald
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: emerald
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_TIEDING:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l铁&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: iron_ingot
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: iron_ingot
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_JINDING:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l金&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: gold_ingot
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: gold_ingot
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_SHIYING:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l石英&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: quartz
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: quartz
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_HONGSHI:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l红石&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: redstone
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: redstone
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_QINGJINSHI:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l青金石&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: lapis_lazuli
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: lapis_lazuli
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE
+JIYIN_MEITAN:
+  lateInit: false
+  item_group: jiyin
+  item:
+    name: '&b&l鸡因&c&l煤炭&b&l芯片'
+    lore:
+      - '&8用于制作鸡因的升级机器'
+      - ' '
+    material: coal
+    amount: 1
+  placeable: false
+  recipe:
+    1:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    2:
+      material_type: mc
+      material: chicken
+      amount: 16
+    3:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    4:
+      material_type: mc
+      material: chicken
+      amount: 16
+    5:
+      material_type: mc
+      material: coal
+      amount: 1
+    6:
+      material_type: mc
+      material: chicken
+      amount: 16
+    7:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+    8:
+      material_type: mc
+      material: chicken
+      amount: 16
+    9:
+      material_type: slimefun
+      material: GCE_EXCITATION_CHAMBER_2
+      amount: 1
+  recipe_type: ENHANCED_CRAFTING_TABLE

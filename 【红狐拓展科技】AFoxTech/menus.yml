@@ -1,0 +1,1497 @@
+CORE_MACHINE:
+  title: '&d机器&r·§9&l核心复制机'
+  slots:
+    3:
+      material: gray_stained_glass_pane
+      name: '&a'
+    4:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7左侧为输入槽'
+      - '&7右侧为输出槽'
+      - '&7此提示下方为非消耗型物品输入槽'
+      - '&7非消耗型物品输入槽也可作为普通的输入槽'
+    5:
+      material: gray_stained_glass_pane
+      name: '&a'
+    12:
+      material: gray_stained_glass_pane
+      name: '&a'
+    14:
+      material: gray_stained_glass_pane
+      name: '&a'
+    21:
+      material: blue_stained_glass_pane
+      name: '&a'
+    22:
+      material: black_stained_glass_pane
+      name: '&a'
+      progressbar: true
+      progressBarItem:
+        material: FLINT_AND_STEEL
+    23:
+      material: orange_stained_glass_pane
+      name: '&a'
+    31:
+      material: gray_stained_glass_pane
+      name: '&a'
+    40:
+      material: gray_stained_glass_pane
+      name: '&a'
+    49:
+      material: gray_stained_glass_pane
+      name: '&a'
+ZHONGJI_MACHINE:
+  title: '&d机器&r·§9&l机器工厂'
+  slots:
+    22:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7左侧为输入槽'
+      - '&7右侧为输出槽'
+    4:
+      material: gray_stained_glass_pane
+      name: '&a'
+    13:
+      material: gray_stained_glass_pane
+      name: '&a'
+    31:
+      material: black_stained_glass_pane
+      name: '&a'
+      progressbar: true
+      progressBarItem:
+        material: redstone_torch
+    40:
+      material: gray_stained_glass_pane
+      name: '&a'
+    49:
+      material: gray_stained_glass_pane
+      name: '&a'
+GONGYE_TIANKONGHUISHOUJIA:
+  title: '&d工业&r·&e&l天空回收机&r&b❶'
+  slots: 
+    4:
+      material: black_stained_glass_pane
+      name: '&a'
+      progressbar: true
+      progressBarItem:
+        material: redstone_torch
+GONGYE_TIANKONGHUISHOUJIB:
+  title: '&d工业&r·&e&l天空回收机&r&b❷'
+  slots: 
+    4:
+      material: black_stained_glass_pane
+      name: '&a'
+      progressbar: true
+      progressBarItem:
+        material: redstone_torch
+GONGYE_ZIDONGJINSHUYELIANLU:
+  title: '&d工业&r·&e&l自动金属冶炼炉&r'
+  slots: 
+    5:
+      material: black_stained_glass_pane
+      name: '&a'
+      progressbar: true
+      progressBarItem:
+        material: redstone_torch
+GONGYE_ZIDONGMUJU:
+  title: '&d工业&r·&e&l自动模具&r'
+  slots: 
+    2:
+      material: black_stained_glass_pane
+      name: '&a'
+      progressbar: true
+      progressBarItem:
+        material: redstone_torch
+GONGYE_YASUOJIA:
+  title: '&d工业&r·&e&l压缩机&r&b❶'
+  slots: 
+    2:
+      material: black_stained_glass_pane
+      name: '&a'
+      progressbar: true
+      progressBarItem:
+        material: redstone_torch
+GONGYE_YASUOJIB:
+  title: '&d工业&r·&e&l压缩机&r&b❷'
+  slots: 
+    2:
+      material: black_stained_glass_pane
+      name: '&a'
+      progressbar: true
+      progressBarItem:
+        material: redstone_torch
+MODI_ZIDONGNAMIGONGZUOTAI:
+  title: '&d末地科技&r·§1&l自动纳米工作台'
+  slots: 
+    6:
+      material: black_stained_glass_pane
+      name: '&a'
+      progressbar: true
+      progressBarItem:
+        material: redstone_torch
+
+
+WUJIN_COPPER_DUST:
+  title: '&d无尽&7·&a&l铜粉生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_IRON_DUST:
+  title: '&d无尽&7·&a&l铁粉生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_GOLD_DUST:
+  title: '&d无尽&7·&a&l金粉生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_TIN_DUST:
+  title: '&d无尽&7·&a&l锡粉生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_SILVER_DUST:
+  title: '&d无尽&7·&a&l银粉生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_LEAD_DUST:
+  title: '&d无尽&7·&a&l银粉生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_ALUMINUM_DUST:
+  title: '&d无尽&7·&a&l铝粉生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_ZINC_DUST:
+  title: '&d无尽&7·&a&l锌粉生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_MAGNESIUM_DUST:
+  title: '&d无尽&7·&a&l镁粉生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_COPPER_INGOT:
+  title: '&d无尽&7·&a&l铜锭生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_IRON_INGOT:
+  title: '&d无尽&7·&a&l铁锭生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_GOLD_INGOT:
+  title: '&d无尽&7·&a&l金锭生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_TIN_INGOT:
+  title: '&d无尽&7·&a&l锡锭生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_SILVER_INGOT:
+  title: '&d无尽&7·&a&l银锭生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_LEAD_INGOT:
+  title: '&d无尽&7·&a&l银锭生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_ALUMINUM_INGOT:
+  title: '&d无尽&7·&a&l铝锭生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_ZINC_INGOT:
+  title: '&d无尽&7·&a&l锌锭生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+WUJIN_MAGNESIUM_INGOT:
+  title: '&d无尽&7·&a&l镁锭生成器'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINTONGHEJINDINGA:
+  title: '&d动力科技&7·&3&l银铜合金锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINTONGHEJINDINGB:
+  title: '&d动力科技&7·&3&l银铜合金锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINTONGHEJINDINGC:
+  title: '&d动力科技&7·&3&l银铜合金锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINTONGHEJINDINGD:
+  title: '&d动力科技&7·&3&l银铜合金锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_CIGANGA:
+  title: '&d动力科技&7·&3&l磁钢蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_CIGANGB:
+  title: '&d动力科技&7·&3&l磁钢蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_CIGANGC:
+  title: '&d动力科技&7·&3&l磁钢蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_CIGANGD:
+  title: '&d动力科技&7·&3&l磁钢蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINGLVDINGA:
+  title: '&d动力科技&7·&3&l硬铝锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINGLVDINGB:
+  title: '&d动力科技&7·&3&l硬铝锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINGLVDINGC:
+  title: '&d动力科技&7·&3&l硬铝锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINGLVDINGD:
+  title: '&d动力科技&7·&3&l硬铝锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HANXIDINGA:
+  title: '&d动力科技&7·&3&l焊锡锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HANXIDINGB:
+  title: '&d动力科技&7·&3&l焊锡锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HANXIDINGC:
+  title: '&d动力科技&7·&3&l焊锡锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HANXIDINGD:
+  title: '&d动力科技&7·&3&l焊锡锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_LVHUANGTONGDINGA:
+  title: '&d动力科技&7·&3&l铝黄铜锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_LVHUANGTONGDINGB:
+  title: '&d动力科技&7·&3&l铝黄铜锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_LVHUANGTONGDINGC:
+  title: '&d动力科技&7·&3&l铝黄铜锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_LVHUANGTONGDINGD:
+  title: '&d动力科技&7·&3&l铝黄铜锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HUANGTONGDINGA:
+  title: '&d动力科技&7·&3&l黄铜锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HUANGTONGDINGB:
+  title: '&d动力科技&7·&3&l黄铜锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HUANGTONGDINGC:
+  title: '&d动力科技&7·&3&l黄铜锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HUANGTONGDINGD:
+  title: '&d动力科技&7·&3&l黄铜锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_NIEDINGA:
+  title: '&d动力科技&7·&3&l镍锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_NIEDINGB:
+  title: '&d动力科技&7·&3&l镍锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_NIEDINGC:
+  title: '&d动力科技&7·&3&l镍锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_NIEDINGD:
+  title: '&d动力科技&7·&3&l镍锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GUDINGA:
+  title: '&d动力科技&7·&3&l钴锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GUDINGB:
+  title: '&d动力科技&7·&3&l钴锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GUDINGC:
+  title: '&d动力科技&7·&3&l钴锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GUDINGD:
+  title: '&d动力科技&7·&3&l钴锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_KELINSIQINGTONGDINGA:
+  title: '&d动力科技&7·&3&l科林斯青铜锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_KELINSIQINGTONGDINGB:
+  title: '&d动力科技&7·&3&l科林斯青铜锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_KELINSIQINGTONGDINGC:
+  title: '&d动力科技&7·&3&l科林斯青铜锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_KELINSIQINGTONGDINGD:
+  title: '&d动力科技&7·&3&l科林斯青铜锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_DUJINTIEDINGA:
+  title: '&d动力科技&7·&3&l镀金铁锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_DUJINTIEDINGB:
+  title: '&d动力科技&7·&3&l镀金铁锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_DUJINTIEDINGC:
+  title: '&d动力科技&7·&3&l镀金铁锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_DUJINTIEDINGD:
+  title: '&d动力科技&7·&3&l镀金铁锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GANGDINGA:
+  title: '&d动力科技&7·&3&l钢锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GANGDINGB:
+  title: '&d动力科技&7·&3&l钢锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GANGDINGC:
+  title: '&d动力科技&7·&3&l钢锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GANGDINGD:
+  title: '&d动力科技&7·&3&l钢锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOZUANSHIA:
+  title: '&d动力科技&7·&3&l人造钻石蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOZUANSHIB:
+  title: '&d动力科技&7·&3&l人造钻石蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOZUANSHIC:
+  title: '&d动力科技&7·&3&l人造钻石蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOZUANSHID:
+  title: '&d动力科技&7·&3&l人造钻石蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOLANBAOSHIA:
+  title: '&d动力科技&7·&3&l人造蓝宝石蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOLANBAOSHIB:
+  title: '&d动力科技&7·&3&l人造蓝宝石蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOLANBAOSHIC:
+  title: '&d动力科技&7·&3&l人造蓝宝石蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOLANBAOSHID:
+  title: '&d动力科技&7·&3&l人造蓝宝石蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOLVBAOSHIA:
+  title: '&d动力科技&7·&3&l人造绿宝石蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOLVBAOSHIB:
+  title: '&d动力科技&7·&3&l人造绿宝石蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOLVBAOSHIC:
+  title: '&d动力科技&7·&3&l人造绿宝石蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_RENZAOLVBAOSHID:
+  title: '&d动力科技&7·&3&l人造绿宝石蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GUITIEA:
+  title: '&d动力科技&7·&3&l硅铁蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GUITIEB:
+  title: '&d动力科技&7·&3&l硅铁蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GUITIEC:
+  title: '&d动力科技&7·&3&l硅铁蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_GUITIED:
+  title: '&d动力科技&7·&3&l硅铁蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_DAMASHIGEGANGA:
+  title: '&d动力科技&7·&3&l大马士革钢蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_DAMASHIGEGANGB:
+  title: '&d动力科技&7·&3&l大马士革钢蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_DAMASHIGEGANGC:
+  title: '&d动力科技&7·&3&l大马士革钢蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_DAMASHIGEGANGD:
+  title: '&d动力科技&7·&3&l大马士革钢蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HEIJINGANGSHIA:
+  title: '&d动力科技&7·&3&l黑金刚石蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HEIJINGANGSHIB:
+  title: '&d动力科技&7·&3&l黑金刚石蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HEIJINGANGSHIC:
+  title: '&d动力科技&7·&3&l黑金刚石蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HEIJINGANGSHID:
+  title: '&d动力科技&7·&3&l黑金刚石蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_QIANGHUAHEJINDINGA:
+  title: '&d动力科技&7·&3&l强化合金锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_QIANGHUAHEJINDINGB:
+  title: '&d动力科技&7·&3&l强化合金锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_QIANGHUAHEJINDINGC:
+  title: '&d动力科技&7·&3&l强化合金锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_QIANGHUAHEJINDINGD:
+  title: '&d动力科技&7·&3&l强化合金锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINGHUAJINSHUA:
+  title: '&d动力科技&7·&3&l硬化金属蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINGHUAJINSHUB:
+  title: '&d动力科技&7·&3&l硬化金属蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINGHUAJINSHUC:
+  title: '&d动力科技&7·&3&l硬化金属蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_YINGHUAJINSHUD:
+  title: '&d动力科技&7·&3&l硬化金属蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HONGSHIHEJINDINGA:
+  title: '&d动力科技&7·&3&l红石合金锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HONGSHIHEJINDINGB:
+  title: '&d动力科技&7·&3&l红石合金锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HONGSHIHEJINDINGC:
+  title: '&d动力科技&7·&3&l红石合金锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_HONGSHIHEJINDINGD:
+  title: '&d动力科技&7·&3&l红石合金锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_QINGTONGDINGA:
+  title: '&d动力科技&7·&3&l青铜锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_QINGTONGDINGB:
+  title: '&d动力科技&7·&3&l青铜锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_QINGTONGDINGC:
+  title: '&d动力科技&7·&3&l青铜锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_QINGTONGDINGD:
+  title: '&d动力科技&7·&3&l青铜锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_LVQINGTONGDINGA:
+  title: '&d动力科技&7·&3&l铝青铜锭蜂箱&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_LVQINGTONGDINGB:
+  title: '&d动力科技&7·&3&l铝青铜锭蜂箱&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_LVQINGTONGDINGC:
+  title: '&d动力科技&7·&3&l铝青铜锭蜂箱&b❸'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+BEE_LVQINGTONGDINGD:
+  title: '&d动力科技&7·&3&l铝青铜锭蜂箱&b❹'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+JIYIN_XIAJIEHEJINDINGA:
+  title: '&d鸡因&7·&c&l下界合金锭&b❶'
+  slots: {}
+JIYIN_XIAJIEHEJINDINGB:
+  title: '&d鸡因&7·&c&l下界合金锭&b❶'
+  slots: {}
+JIYIN_ZUANSHIA:
+  title: '&d鸡因&7·&c&l钻石&b❶'
+  slots: {}
+JIYIN_ZUANSHIB:
+  title: '&d鸡因&7·&c&l钻石&b❷'
+  slots: {}
+JIYIN_LVBAOSHIA:
+  title: '&d鸡因&7·&c&l绿宝石&b❶'
+  slots: {}
+JIYIN_LVBAOSHIB:
+  title: '&d鸡因&7·&c&l绿宝石&b❷'
+  slots: {}
+JIYIN_TIEDINGA:
+  title: '&d鸡因&7·&c&l铁锭&b❶'
+  slots: {}
+JIYIN_TIEDINGB:
+  title: '&d鸡因&7·&c&l铁锭&b❷'
+  slots: {}
+JIYIN_JINDINGA:
+  title: '&d鸡因&7·&c&l金锭&b❶'
+  slots: {}
+JIYIN_JINDINGB:
+  title: '&d鸡因&7·&c&l金锭&b❷'
+  slots: {}
+JIYIN_SHIYINGA:
+  title: '&d鸡因&7·&c&l石英&b❶'
+  slots: {}
+JIYIN_SHIYINGB:
+  title: '&d鸡因&7·&c&l石英&b❷'
+  slots: {}
+JIYIN_HONGSHIA:
+  title: '&d鸡因&7·&c&l红石&b❶'
+  slots: {}
+JIYIN_HONGSHIB:
+  title: '&d鸡因&7·&c&l红石&b❷'
+  slots: {}
+JIYIN_QINGJINSHIA:
+  title: '&d鸡因&7·&c&l青金石&b❶'
+  slots: {}
+JIYIN_QINGJINSHIB:
+  title: '&d鸡因&7·&c&l青金石&b❷'
+  slots: {}
+JIYIN_MEITANA:
+  title: '&d鸡因&7·&c&l煤炭&b❶'
+  slots: {}
+JIYIN_MEITANB:
+  title: '&d鸡因&7·&c&l煤炭&b❷'
+  slots: {}
+ZHONGJI_FENGWANGA:
+  title: '&d终极机器 &7· &b&l蜂王一体机&r&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_FENGWANGB:
+  title: '&d终极机器 &7· &b&l蜂王一体机&r&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_DAGONGJIA:
+  title: '&d终极机器 &7· &b&l大公鸡一体机&r&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_DAGONGJIB:
+  title: '&d终极机器 &7· &b&l大公鸡一体机&r&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_KUANGFENA:
+  title: '&d终极机器 &7· &b&l矿粉生产线一体机&r&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_KUANGFENB:
+  title: '&d终极机器 &7· &b&l矿粉生产线一体机&r&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_KUANGDINGA:
+  title: '&d终极机器 &7· &b&l矿锭生产线一体机&r&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_KUANGDINGB:
+  title: '&d终极机器 &7· &b&l矿锭生产线一体机&r&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_DIANCITIEA:
+  title: '&d终极机器 &7· &b&l电磁铁一体机&r'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_DIANDONGMADAA:
+  title: '&d终极机器 &7· &b&l电动马达一体机&r'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+ZHONGJI_YUANSHI:
+  title: '&d终极机器 &7· &b&l终极圆石生成器&r'
+  slots: {}
+MODI_LIZISHENGCHANJIA:
+  title: '&d末地科技 &7· &1&l粒子生产机&r&b❶'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
+MODI_LIZISHENGCHANJIB:
+  title: '&d末地科技 &7· &1&l粒子生产机&r&b❷'
+  slots:
+    0:
+      name: '&f提示'
+      material_type: mc
+      material: BIRCH_SIGN
+      modelId: 88788
+      glow: true
+      lore:
+      - '&7除我以外都是输出槽'
